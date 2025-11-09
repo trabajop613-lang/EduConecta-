@@ -1,0 +1,7 @@
+{
+  "name": "EduConecta",
+  "description": "A free educational platform for schools to connect teachers, students, and administrators in real-time. Features include announcements, task management, automated attendance, and secure content filtering.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
